@@ -1,0 +1,22 @@
+{
+    "personalizations": [
+        {
+            "to": [
+                {
+                    "email": "akshayprabhu19012005@gmail.com"
+                }
+            ],
+            "subject": "🚀 AquaAdapt Production Success Test"
+        }
+    ],
+    "from": {
+        "email": "akshayprabhu19012005@gmail.com",
+        "name": "AquaAdapt Global"
+    },
+    "content": [
+        {
+            "type": "text/html",
+            "value": "<h1>Production is 100% Live!</h1><p>Your production email relay is now active and the sender identity is verified.</p>"
+        }
+    ]
+}

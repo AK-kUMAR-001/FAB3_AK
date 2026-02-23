@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="32" fill="#064663"/>
+  <rect x="6" y="6" width="180" height="180" rx="28" fill="url(#g)" stroke="#0A7EA4" stroke-width="2"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#064663"/>
+      <stop offset="1" stop-color="#0A7EA4"/>
+    </linearGradient>
+  </defs>
+  <!-- Water drop -->
+  <path d="M96 40 C96 40 56 90 56 116 C56 138 74 156 96 156 C118 156 136 138 136 116 C136 90 96 40 96 40Z" fill="#00D4FF" opacity="0.9"/>
+  <path d="M96 52 C96 52 68 92 68 114 C68 130 80 144 96 144 C112 144 124 130 124 114 C124 92 96 52 96 52Z" fill="#41E5FF" opacity="0.5"/>
+  <!-- Text -->
+  <text x="96" y="178" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">AquaAdapt</text>
+</svg>
