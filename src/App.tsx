@@ -19,6 +19,7 @@ import Landing from "./pages/Landing";
 import Index from "./pages/Index";
 import Customer from "./pages/Customer";
 import QRGenerator from "./pages/QRGenerator";
+import Download from "./pages/Download";
 
 import Services from "./pages/Services";
 import Booking from "./pages/Booking";
@@ -62,6 +63,9 @@ const App = () => {
 
               {/* Special Customer QR Entry */}
               <Route path="/customer" element={<Customer />} />
+
+              {/* APK Download Landing */}
+              <Route path="/download" element={<Download />} />
 
               {/* Reset route - clears storage */}
               <Route path="/reset" element={<Reset />} />
